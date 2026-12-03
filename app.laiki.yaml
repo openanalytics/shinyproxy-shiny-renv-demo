@@ -1,0 +1,11 @@
+laiki-metadata:
+  resource-type: ShinyProxyApp
+  target-name: shinyproxy-demo
+  target-namespace: shinyproxy-demo
+laiki-spec:
+  id: shiny-renv-demo
+  access-groups:
+  - users
+  container-image: openanalytics/shinyproxy-shiny-renv-demo
+  description: Demo app using renv
+  template-group: apps
